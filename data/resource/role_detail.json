@@ -1,6 +1,6 @@
 {
   "name": "role_detail",
-  "last_updated": "2026-11-12T05:27:25Z",
+  "last_updated": "2026-11-29T02:33:08Z",
   "files": [
     {
       "name": "chain_1.png",
@@ -101,6 +101,11 @@
       "name": "chain_1.png",
       "path": "role_detail/chains/1212/chain_1.png",
       "size": 2824
+    },
+    {
+      "name": "chain_1.png",
+      "path": "role_detail/chains/1213/chain_1.png",
+      "size": 2698
     },
     {
       "name": "chain_1.png",
@@ -429,6 +434,11 @@
     },
     {
       "name": "chain_2.png",
+      "path": "role_detail/chains/1213/chain_2.png",
+      "size": 3636
+    },
+    {
+      "name": "chain_2.png",
       "path": "role_detail/chains/1301/chain_2.png",
       "size": 3546
     },
@@ -751,6 +761,11 @@
       "name": "chain_3.png",
       "path": "role_detail/chains/1212/chain_3.png",
       "size": 2708
+    },
+    {
+      "name": "chain_3.png",
+      "path": "role_detail/chains/1213/chain_3.png",
+      "size": 3552
     },
     {
       "name": "chain_3.png",
@@ -1079,6 +1094,11 @@
     },
     {
       "name": "chain_4.png",
+      "path": "role_detail/chains/1213/chain_4.png",
+      "size": 3682
+    },
+    {
+      "name": "chain_4.png",
       "path": "role_detail/chains/1301/chain_4.png",
       "size": 3360
     },
@@ -1404,6 +1424,11 @@
     },
     {
       "name": "chain_5.png",
+      "path": "role_detail/chains/1213/chain_5.png",
+      "size": 3606
+    },
+    {
+      "name": "chain_5.png",
       "path": "role_detail/chains/1301/chain_5.png",
       "size": 3552
     },
@@ -1726,6 +1751,11 @@
       "name": "chain_6.png",
       "path": "role_detail/chains/1212/chain_6.png",
       "size": 3086
+    },
+    {
+      "name": "chain_6.png",
+      "path": "role_detail/chains/1213/chain_6.png",
+      "size": 3674
     },
     {
       "name": "chain_6.png",
@@ -2283,6 +2313,11 @@
       "size": 1974
     },
     {
+      "name": "skill_决斗技巧.png",
+      "path": "role_detail/skill/1513/skill_决斗技巧.png",
+      "size": 4126
+    },
+    {
       "name": "skill_决电.png",
       "path": "role_detail/skill/1303/skill_决电.png",
       "size": 2674
@@ -2331,6 +2366,11 @@
       "name": "skill_击雠.png",
       "path": "role_detail/skill/1602/skill_击雠.png",
       "size": 5692
+    },
+    {
+      "name": "skill_初拥.png",
+      "path": "role_detail/skill/1213/skill_初拥.png",
+      "size": 5790
     },
     {
       "name": "skill_到我了！.png",
@@ -2418,6 +2458,11 @@
       "size": 4758
     },
     {
+      "name": "skill_午时已至.png",
+      "path": "role_detail/skill/1513/skill_午时已至.png",
+      "size": 4000
+    },
+    {
       "name": "skill_协议突破.png",
       "path": "role_detail/skill/1511/skill_协议突破.png",
       "size": 2300
@@ -2451,6 +2496,11 @@
       "name": "skill_历历在目.png",
       "path": "role_detail/skill/1109/skill_历历在目.png",
       "size": 3712
+    },
+    {
+      "name": "skill_压弹入膛.png",
+      "path": "role_detail/skill/1513/skill_压弹入膛.png",
+      "size": 3162
     },
     {
       "name": "skill_双联合相.png",
@@ -2506,6 +2556,11 @@
       "name": "skill_启示.png",
       "path": "role_detail/skill/1506/skill_启示.png",
       "size": 3428
+    },
+    {
+      "name": "skill_吻以月色.png",
+      "path": "role_detail/skill/1213/skill_吻以月色.png",
+      "size": 4954
     },
     {
       "name": "skill_命源输送.png",
@@ -2668,6 +2723,11 @@
       "size": 2304
     },
     {
+      "name": "skill_妄欲如玫.png",
+      "path": "role_detail/skill/1213/skill_妄欲如玫.png",
+      "size": 4568
+    },
+    {
       "name": "skill_妙笔丹青.png",
       "path": "role_detail/skill/1105/skill_妙笔丹青.png",
       "size": 3594
@@ -2706,6 +2766,11 @@
       "name": "skill_导电伤害加成提升.png",
       "path": "role_detail/skill/1303/skill_导电伤害加成提升.png",
       "size": 4106
+    },
+    {
+      "name": "skill_小莫比的庇佑.png",
+      "path": "role_detail/skill/1513/skill_小莫比的庇佑.png",
+      "size": 4540
     },
     {
       "name": "skill_尚未落地的旋律.png",
@@ -2871,6 +2936,11 @@
       "name": "skill_悬丝华刃舞.png",
       "path": "role_detail/skill/1302/skill_悬丝华刃舞.png",
       "size": 2004
+    },
+    {
+      "name": "skill_愿者上钩.png",
+      "path": "role_detail/skill/1513/skill_愿者上钩.png",
+      "size": 1244
     },
     {
       "name": "skill_慢镜头.png",
@@ -3678,6 +3748,11 @@
       "size": 3756
     },
     {
+      "name": "skill_暴雨将至.png",
+      "path": "role_detail/skill/1513/skill_暴雨将至.png",
+      "size": 6308
+    },
+    {
       "name": "skill_暴风雨.png",
       "path": "role_detail/skill/1409/skill_暴风雨.png",
       "size": 5008
@@ -3816,6 +3891,11 @@
       "name": "skill_死生流溢.png",
       "path": "role_detail/skill/1505/skill_死生流溢.png",
       "size": 2952
+    },
+    {
+      "name": "skill_残香.png",
+      "path": "role_detail/skill/1213/skill_残香.png",
+      "size": 5860
     },
     {
       "name": "skill_殷殷其雷.png",
@@ -4238,6 +4318,16 @@
       "size": 4484
     },
     {
+      "name": "skill_狂雷骤起.png",
+      "path": "role_detail/skill/1309/skill_狂雷骤起.png",
+      "size": 3200
+    },
+    {
+      "name": "skill_狂雷骤起.png",
+      "path": "role_detail/skill/1310/skill_狂雷骤起.png",
+      "size": 3200
+    },
+    {
       "name": "skill_狮班免掠，逢场避让.png",
       "path": "role_detail/skill/1104/skill_狮班免掠，逢场避让.png",
       "size": 4048
@@ -4316,6 +4406,11 @@
       "name": "skill_生气的黑咩.png",
       "path": "role_detail/skill/1203/skill_生气的黑咩.png",
       "size": 5286
+    },
+    {
+      "name": "skill_生花.png",
+      "path": "role_detail/skill/1213/skill_生花.png",
+      "size": 4418
     },
     {
       "name": "skill_留痕·踏雪点星.png",
@@ -4443,6 +4538,11 @@
       "size": 3428
     },
     {
+      "name": "skill_第二次心跳.png",
+      "path": "role_detail/skill/1513/skill_第二次心跳.png",
+      "size": 3542
+    },
+    {
       "name": "skill_策电.png",
       "path": "role_detail/skill/1302/skill_策电.png",
       "size": 2252
@@ -4481,6 +4581,11 @@
       "name": "skill_绯光.png",
       "path": "role_detail/skill/1602/skill_绯光.png",
       "size": 4210
+    },
+    {
+      "name": "skill_绯宴.png",
+      "path": "role_detail/skill/1213/skill_绯宴.png",
+      "size": 4440
     },
     {
       "name": "skill_绯红绽放.png",
@@ -4643,6 +4748,11 @@
       "size": 4032
     },
     {
+      "name": "skill_荆玫血刑.png",
+      "path": "role_detail/skill/1213/skill_荆玫血刑.png",
+      "size": 5906
+    },
+    {
       "name": "skill_草木生长.png",
       "path": "role_detail/skill/1503/skill_草木生长.png",
       "size": 7770
@@ -4708,6 +4818,11 @@
       "size": 4162
     },
     {
+      "name": "skill_血月哀歌.png",
+      "path": "role_detail/skill/1213/skill_血月哀歌.png",
+      "size": 5544
+    },
+    {
       "name": "skill_行刃.png",
       "path": "role_detail/skill/1604/skill_行刃.png",
       "size": 2332
@@ -4736,6 +4851,11 @@
       "name": "skill_衔火洞明.png",
       "path": "role_detail/skill/1205/skill_衔火洞明.png",
       "size": 1856
+    },
+    {
+      "name": "skill_裁妄作蕊.png",
+      "path": "role_detail/skill/1213/skill_裁妄作蕊.png",
+      "size": 3624
     },
     {
       "name": "skill_裁竹为锋.png",
@@ -5198,6 +5318,11 @@
       "size": 2444
     },
     {
+      "name": "skill_路见不平.png",
+      "path": "role_detail/skill/1513/skill_路见不平.png",
+      "size": 4600
+    },
+    {
       "name": "skill_踏月归心.png",
       "path": "role_detail/skill/1311/skill_踏月归心.png",
       "size": 2848
@@ -5296,6 +5421,11 @@
       "name": "skill_鉴珍.png",
       "path": "role_detail/skill/1106/skill_鉴珍.png",
       "size": 3394
+    },
+    {
+      "name": "skill_钓个大的.png",
+      "path": "role_detail/skill/1513/skill_钓个大的.png",
+      "size": 5686
     },
     {
       "name": "skill_铭记.png",

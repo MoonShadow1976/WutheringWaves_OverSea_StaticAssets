@@ -1,6 +1,6 @@
 {
   "name": "waves_avatar",
-  "last_updated": "2026-11-12T05:27:25Z",
+  "last_updated": "2026-11-29T02:33:08Z",
   "files": [
     {
       "name": "role_head_1102.png",
@@ -101,6 +101,11 @@
       "name": "role_head_1212.png",
       "path": "waves_avatar/role_head_1212.png",
       "size": 19510
+    },
+    {
+      "name": "role_head_1213.png",
+      "path": "waves_avatar/role_head_1213.png",
+      "size": 36410
     },
     {
       "name": "role_head_1301.png",
@@ -281,6 +286,11 @@
       "name": "role_head_1512.png",
       "path": "waves_avatar/role_head_1512.png",
       "size": 21804
+    },
+    {
+      "name": "role_head_1513.png",
+      "path": "waves_avatar/role_head_1513.png",
+      "size": 39136
     },
     {
       "name": "role_head_1601.png",

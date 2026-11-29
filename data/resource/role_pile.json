@@ -1,6 +1,6 @@
 {
   "name": "role_pile",
-  "last_updated": "2026-11-12T05:27:25Z",
+  "last_updated": "2026-11-29T02:33:08Z",
   "files": [
     {
       "name": "role_pile_1102.png",
@@ -101,6 +101,11 @@
       "name": "role_pile_1212.png",
       "path": "role_pile/role_pile_1212.png",
       "size": 173772
+    },
+    {
+      "name": "role_pile_1213.png",
+      "path": "role_pile/role_pile_1213.png",
+      "size": 157686
     },
     {
       "name": "role_pile_1301.png",
@@ -281,6 +286,11 @@
       "name": "role_pile_1512.png",
       "path": "role_pile/role_pile_1512.png",
       "size": 180054
+    },
+    {
+      "name": "role_pile_1513.png",
+      "path": "role_pile/role_pile_1513.png",
+      "size": 142042
     },
     {
       "name": "role_pile_1601.png",
