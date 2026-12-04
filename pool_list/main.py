@@ -482,6 +482,8 @@ def get_extra_pool():
                             pool["start_time"] = extra["start_time"]
 
                             add_pool(pool)
+                elif len(five_star_matches) != 1:
+                    print(" 角色/武器活动唤取 角色 ！需手动修复，写入fixed")
 
             # 提取5星武器
             five_w_star_text = re.search(r"角色活动唤取(.*?)(?=武器活动唤取|$)", extra["content"])
@@ -512,6 +514,8 @@ def get_extra_pool():
                             pool["start_time"] = extra["start_time"]
 
                             add_pool(pool)
+                elif len(five_star_matches) != 1:
+                    print(" 角色/武器活动唤取 武器 ！需手动修复，写入fixed")
 
 
 get_pool_list("角色活动唤取")
@@ -602,6 +606,156 @@ fixed = [
         "pool_type": "武器活动唤取",
         "start_time": "2026-06-18 10:00:00",
         "end_time": "2026-07-09 11:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1575886154357231616",
+        "name": "秧秧・玄翎",
+        "title": "牵翎祈万声",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/496b0026cd0140e18fa6e6c59be8e0e920261127.jpeg",
+        "five_star_ids": [
+            "1610"
+        ],
+        "five_star_names": [
+            "秧秧・玄翎"
+        ],
+        "four_star_ids": [
+            "1602",
+            "1103",
+            "1303"
+        ],
+        "four_star_names": [
+            "丹瑾",
+            "白芷",
+            "渊武"
+        ],
+        "pool_type": "角色活动唤取",
+        "start_time": "2026-12-03 10:00:00",
+        "end_time": "2026-12-21 11:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1575886154357231616",
+        "name": "穗穗",
+        "title": "斟雨祝荷风",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/ef05012ff6cb4ed9ae67fe8f1fa7208b20261127.jpeg",
+        "five_star_ids": [
+            "1110"
+        ],
+        "five_star_names": [
+            "穗穗"
+        ],
+        "four_star_ids": [
+            "1602",
+            "1103",
+            "1303"
+        ],
+        "four_star_names": [
+            "丹瑾",
+            "白芷",
+            "渊武"
+        ],
+        "pool_type": "角色活动唤取",
+        "start_time": "2026-12-03 10:00:00",
+        "end_time": "2026-12-21 11:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1575886154357231616",
+        "name": "绯雪",
+        "title": "雪色所映千般未来",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/8fd3941355194c6c95b0844158355c9220261127.jpeg",
+        "five_star_ids": [
+            "1108"
+        ],
+        "five_star_names": [
+            "绯雪"
+        ],
+        "four_star_ids": [
+            "1602",
+            "1103",
+            "1303"
+        ],
+        "four_star_names": [
+            "丹瑾",
+            "白芷",
+            "渊武"
+        ],
+        "pool_type": "角色活动唤取",
+        "start_time": "2026-12-03 10:00:00",
+        "end_time": "2026-12-21 11:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1575886154357231616",
+        "name": "天之苍苍",
+        "title": "天之苍苍",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/2105b188e3724ad0b309621bd6be68a620261127.jpeg",
+        "five_star_ids": [
+            "21020096"
+        ],
+        "five_star_names": [
+            "天之苍苍"
+        ],
+        "four_star_ids": [
+            "21020044",
+            "21050024",
+            "21040064"
+        ],
+        "four_star_names": [
+            "不归孤军",
+            "奇幻变奏",
+            "骇行"
+        ],
+        "pool_type": "武器活动唤取",
+        "start_time": "2026-12-03 10:00:00",
+        "end_time": "2026-12-21 11:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1575886154357231616",
+        "name": "栖霞饮露",
+        "title": "栖霞饮露",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/8c43877f621b46dfbf2a100a3d5d443b20261127.jpeg",
+        "five_star_ids": [
+            "21050096"
+        ],
+        "five_star_names": [
+            "栖霞饮露"
+        ],
+        "four_star_ids": [
+            "21020044",
+            "21050024",
+            "21040064"
+        ],
+        "four_star_names": [
+            "不归孤军",
+            "奇幻变奏",
+            "骇行"
+        ],
+        "pool_type": "武器活动唤取",
+        "start_time": "2026-12-03 10:00:00",
+        "end_time": "2026-12-21 11:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1575886154357231616",
+        "name": "灼霜",
+        "title": "灼霜",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/fb193443381848cc90cc3c9ce7d0eafc20261127.jpeg",
+        "five_star_ids": [
+            "21020086"
+        ],
+        "five_star_names": [
+            "灼霜"
+        ],
+        "four_star_ids": [
+            "21020044",
+            "21050024",
+            "21040064"
+        ],
+        "four_star_names": [
+            "不归孤军",
+            "奇幻变奏",
+            "骇行"
+        ],
+        "pool_type": "武器活动唤取",
+        "start_time": "2026-12-03 10:00:00",
+        "end_time": "2026-12-21 11:59:59"
     },
 ]
 
