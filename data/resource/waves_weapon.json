@@ -1,6 +1,6 @@
 {
   "name": "waves_weapon",
-  "last_updated": "2026-11-29T02:33:08Z",
+  "last_updated": "2026-12-20T10:48:58Z",
   "files": [
     {
       "name": "weapon_21010011.png",
@@ -121,6 +121,11 @@
       "name": "weapon_21010104.png",
       "path": "waves_weapon/weapon_21010104.png",
       "size": 13154
+    },
+    {
+      "name": "weapon_21010114.png",
+      "path": "waves_weapon/weapon_21010114.png",
+      "size": 17974
     },
     {
       "name": "weapon_21020011.png",
@@ -366,6 +371,11 @@
       "name": "weapon_21030084.png",
       "path": "waves_weapon/weapon_21030084.png",
       "size": 10210
+    },
+    {
+      "name": "weapon_21030086.png",
+      "path": "waves_weapon/weapon_21030086.png",
+      "size": 19028
     },
     {
       "name": "weapon_21030094.png",
@@ -626,6 +636,11 @@
       "name": "weapon_21050116.png",
       "path": "waves_weapon/weapon_21050116.png",
       "size": 46834
+    },
+    {
+      "name": "weapon_21050126.png",
+      "path": "waves_weapon/weapon_21050126.png",
+      "size": 35288
     }
   ],
   "subdirectories": []
