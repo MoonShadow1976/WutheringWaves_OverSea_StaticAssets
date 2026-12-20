@@ -1,11 +1,16 @@
 {
   "name": "skin",
-  "last_updated": "2026-11-29T02:33:08Z",
+  "last_updated": "2026-12-20T10:48:58Z",
   "files": [
     {
       "name": "「为你闪烁的星光」.png",
       "path": "skin/ornament/「为你闪烁的星光」.png",
       "size": 7556
+    },
+    {
+      "name": "「予你微光的星辉」.png",
+      "path": "skin/ornament/「予你微光的星辉」.png",
+      "size": 7686
     },
     {
       "name": "「伴你同行的星轨」.png",
@@ -16,6 +21,11 @@
       "name": "「穿行昼夜的自由之鸽」.png",
       "path": "skin/ornament/「穿行昼夜的自由之鸽」.png",
       "size": 4560
+    },
+    {
+      "name": "不复往昔.png",
+      "path": "skin/weapon/不复往昔.png",
+      "size": 17084
     },
     {
       "name": "云中雀.png",
@@ -183,6 +193,11 @@
       "size": 3428
     },
     {
+      "name": "热烈金羽.png",
+      "path": "skin/fly/热烈金羽.png",
+      "size": 7598
+    },
+    {
       "name": "爪垫指挥家.png",
       "path": "skin/ornament/爪垫指挥家.png",
       "size": 7224
@@ -221,6 +236,16 @@
       "name": "达妮娅玩偶.png",
       "path": "skin/ornament/达妮娅玩偶.png",
       "size": 5946
+    },
+    {
+      "name": "酣眠喵喵.png",
+      "path": "skin/ornament/酣眠喵喵.png",
+      "size": 4360
+    },
+    {
+      "name": "银棘素冕.png",
+      "path": "skin/ornament/银棘素冕.png",
+      "size": 7488
     },
     {
       "name": "雪绒豹豹.png",

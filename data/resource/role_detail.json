@@ -1,6 +1,6 @@
 {
   "name": "role_detail",
-  "last_updated": "2026-11-29T02:33:08Z",
+  "last_updated": "2026-12-20T10:48:58Z",
   "files": [
     {
       "name": "chain_1.png",
@@ -286,6 +286,11 @@
       "name": "chain_1.png",
       "path": "role_detail/chains/1512/chain_1.png",
       "size": 3140
+    },
+    {
+      "name": "chain_1.png",
+      "path": "role_detail/chains/1513/chain_1.png",
+      "size": 3144
     },
     {
       "name": "chain_1.png",
@@ -619,6 +624,11 @@
     },
     {
       "name": "chain_2.png",
+      "path": "role_detail/chains/1513/chain_2.png",
+      "size": 2930
+    },
+    {
+      "name": "chain_2.png",
       "path": "role_detail/chains/1601/chain_2.png",
       "size": 2266
     },
@@ -946,6 +956,11 @@
       "name": "chain_3.png",
       "path": "role_detail/chains/1512/chain_3.png",
       "size": 3030
+    },
+    {
+      "name": "chain_3.png",
+      "path": "role_detail/chains/1513/chain_3.png",
+      "size": 3770
     },
     {
       "name": "chain_3.png",
@@ -1279,6 +1294,11 @@
     },
     {
       "name": "chain_4.png",
+      "path": "role_detail/chains/1513/chain_4.png",
+      "size": 2920
+    },
+    {
+      "name": "chain_4.png",
       "path": "role_detail/chains/1601/chain_4.png",
       "size": 2326
     },
@@ -1609,6 +1629,11 @@
     },
     {
       "name": "chain_5.png",
+      "path": "role_detail/chains/1513/chain_5.png",
+      "size": 2830
+    },
+    {
+      "name": "chain_5.png",
       "path": "role_detail/chains/1601/chain_5.png",
       "size": 2540
     },
@@ -1936,6 +1961,11 @@
       "name": "chain_6.png",
       "path": "role_detail/chains/1512/chain_6.png",
       "size": 2730
+    },
+    {
+      "name": "chain_6.png",
+      "path": "role_detail/chains/1513/chain_6.png",
+      "size": 3366
     },
     {
       "name": "chain_6.png",
@@ -3184,6 +3214,11 @@
     },
     {
       "name": "skill_攻击提升.png",
+      "path": "role_detail/skill/1213/skill_攻击提升.png",
+      "size": 2848
+    },
+    {
+      "name": "skill_攻击提升.png",
       "path": "role_detail/skill/1301/skill_攻击提升.png",
       "size": 2848
     },
@@ -3624,6 +3659,11 @@
     },
     {
       "name": "skill_暴击提升.png",
+      "path": "role_detail/skill/1213/skill_暴击提升.png",
+      "size": 2872
+    },
+    {
+      "name": "skill_暴击提升.png",
       "path": "role_detail/skill/1302/skill_暴击提升.png",
       "size": 2878
     },
@@ -4000,6 +4040,11 @@
     {
       "name": "skill_治疗效果加成提升.png",
       "path": "role_detail/skill/1512/skill_治疗效果加成提升.png",
+      "size": 2766
+    },
+    {
+      "name": "skill_治疗效果加成提升.png",
+      "path": "role_detail/skill/1513/skill_治疗效果加成提升.png",
       "size": 2766
     },
     {
@@ -4395,6 +4440,11 @@
     {
       "name": "skill_生命提升.png",
       "path": "role_detail/skill/1512/skill_生命提升.png",
+      "size": 2858
+    },
+    {
+      "name": "skill_生命提升.png",
+      "path": "role_detail/skill/1513/skill_生命提升.png",
       "size": 2858
     },
     {
