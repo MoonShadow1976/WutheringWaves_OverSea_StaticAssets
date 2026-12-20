@@ -1,196 +1,196 @@
 {
   "name": "material",
-  "last_updated": "2026-12-20T10:48:58Z",
+  "last_updated": "2026-12-20T11:03:27Z",
   "files": [
     {
       "name": "material_2.png",
       "path": "material/material_2.png",
-      "size": 9728
+      "size": 8560
     },
     {
       "name": "material_41.png",
       "path": "material/material_41.png",
-      "size": 15290
+      "size": 14980
     },
     {
       "name": "material_41100011.png",
       "path": "material/material_41100011.png",
-      "size": 12670
+      "size": 12514
     },
     {
       "name": "material_41100012.png",
       "path": "material/material_41100012.png",
-      "size": 12088
+      "size": 11854
     },
     {
       "name": "material_41100013.png",
       "path": "material/material_41100013.png",
-      "size": 14740
+      "size": 14588
     },
     {
       "name": "material_41100014.png",
       "path": "material/material_41100014.png",
-      "size": 17466
+      "size": 17188
     },
     {
       "name": "material_41100021.png",
       "path": "material/material_41100021.png",
-      "size": 13452
+      "size": 13058
     },
     {
       "name": "material_41100022.png",
       "path": "material/material_41100022.png",
-      "size": 14796
+      "size": 13996
     },
     {
       "name": "material_41100023.png",
       "path": "material/material_41100023.png",
-      "size": 10822
+      "size": 9502
     },
     {
       "name": "material_41100024.png",
       "path": "material/material_41100024.png",
-      "size": 13788
+      "size": 13086
     },
     {
       "name": "material_41100031.png",
       "path": "material/material_41100031.png",
-      "size": 13184
+      "size": 12914
     },
     {
       "name": "material_41100032.png",
       "path": "material/material_41100032.png",
-      "size": 15734
+      "size": 15702
     },
     {
       "name": "material_41100033.png",
       "path": "material/material_41100033.png",
-      "size": 16830
+      "size": 16334
     },
     {
       "name": "material_41100034.png",
       "path": "material/material_41100034.png",
-      "size": 19460
+      "size": 19008
     },
     {
       "name": "material_41100041.png",
       "path": "material/material_41100041.png",
-      "size": 17450
+      "size": 15904
     },
     {
       "name": "material_41100042.png",
       "path": "material/material_41100042.png",
-      "size": 21760
+      "size": 20614
     },
     {
       "name": "material_41100043.png",
       "path": "material/material_41100043.png",
-      "size": 23762
+      "size": 22652
     },
     {
       "name": "material_41100044.png",
       "path": "material/material_41100044.png",
-      "size": 29034
+      "size": 28788
     },
     {
       "name": "material_41100051.png",
       "path": "material/material_41100051.png",
-      "size": 6810
+      "size": 6208
     },
     {
       "name": "material_41100052.png",
       "path": "material/material_41100052.png",
-      "size": 8040
+      "size": 6868
     },
     {
       "name": "material_41100053.png",
       "path": "material/material_41100053.png",
-      "size": 10004
+      "size": 9302
     },
     {
       "name": "material_41100054.png",
       "path": "material/material_41100054.png",
-      "size": 15204
+      "size": 15164
     },
     {
       "name": "material_41100061.png",
       "path": "material/material_41100061.png",
-      "size": 10164
+      "size": 9684
     },
     {
       "name": "material_41100062.png",
       "path": "material/material_41100062.png",
-      "size": 13300
+      "size": 12626
     },
     {
       "name": "material_41100063.png",
       "path": "material/material_41100063.png",
-      "size": 18976
+      "size": 18440
     },
     {
       "name": "material_41100064.png",
       "path": "material/material_41100064.png",
-      "size": 22120
+      "size": 21678
     },
     {
       "name": "material_41100071.png",
       "path": "material/material_41100071.png",
-      "size": 6964
+      "size": 6150
     },
     {
       "name": "material_41100072.png",
       "path": "material/material_41100072.png",
-      "size": 10006
+      "size": 9670
     },
     {
       "name": "material_41100073.png",
       "path": "material/material_41100073.png",
-      "size": 15896
+      "size": 15112
     },
     {
       "name": "material_41100074.png",
       "path": "material/material_41100074.png",
-      "size": 20410
+      "size": 19892
     },
     {
       "name": "material_41100081.png",
       "path": "material/material_41100081.png",
-      "size": 8778
+      "size": 8836
     },
     {
       "name": "material_41100082.png",
       "path": "material/material_41100082.png",
-      "size": 11374
+      "size": 11442
     },
     {
       "name": "material_41100083.png",
       "path": "material/material_41100083.png",
-      "size": 13952
+      "size": 14132
     },
     {
       "name": "material_41100084.png",
       "path": "material/material_41100084.png",
-      "size": 19156
+      "size": 18964
     },
     {
       "name": "material_41100091.png",
       "path": "material/material_41100091.png",
-      "size": 7166
+      "size": 6042
     },
     {
       "name": "material_41100092.png",
       "path": "material/material_41100092.png",
-      "size": 8944
+      "size": 7890
     },
     {
       "name": "material_41100093.png",
       "path": "material/material_41100093.png",
-      "size": 10188
+      "size": 9650
     },
     {
       "name": "material_41100094.png",
       "path": "material/material_41100094.png",
-      "size": 10958
+      "size": 10270
     },
     {
       "name": "material_41100101.png",
@@ -255,202 +255,202 @@
     {
       "name": "material_41200031.png",
       "path": "material/material_41200031.png",
-      "size": 6932
+      "size": 6588
     },
     {
       "name": "material_41200032.png",
       "path": "material/material_41200032.png",
-      "size": 8730
+      "size": 8096
     },
     {
       "name": "material_41200033.png",
       "path": "material/material_41200033.png",
-      "size": 10488
+      "size": 10030
     },
     {
       "name": "material_41200034.png",
       "path": "material/material_41200034.png",
-      "size": 13698
+      "size": 12904
     },
     {
       "name": "material_41300005.png",
       "path": "material/material_41300005.png",
-      "size": 12406
+      "size": 12110
     },
     {
       "name": "material_41400014.png",
       "path": "material/material_41400014.png",
-      "size": 25676
+      "size": 25258
     },
     {
       "name": "material_41400024.png",
       "path": "material/material_41400024.png",
-      "size": 21658
+      "size": 21410
     },
     {
       "name": "material_41400034.png",
       "path": "material/material_41400034.png",
-      "size": 23690
+      "size": 22918
     },
     {
       "name": "material_41400044.png",
       "path": "material/material_41400044.png",
-      "size": 29708
+      "size": 29174
     },
     {
       "name": "material_41400054.png",
       "path": "material/material_41400054.png",
-      "size": 12212
+      "size": 12094
     },
     {
       "name": "material_41400064.png",
       "path": "material/material_41400064.png",
-      "size": 27332
+      "size": 27408
     },
     {
       "name": "material_41400074.png",
       "path": "material/material_41400074.png",
-      "size": 33508
+      "size": 33558
     },
     {
       "name": "material_41400084.png",
       "path": "material/material_41400084.png",
-      "size": 24150
+      "size": 23880
     },
     {
       "name": "material_41400094.png",
       "path": "material/material_41400094.png",
-      "size": 20958
+      "size": 20528
     },
     {
       "name": "material_41400104.png",
       "path": "material/material_41400104.png",
-      "size": 28084
+      "size": 28256
     },
     {
       "name": "material_41400114.png",
       "path": "material/material_41400114.png",
-      "size": 14994
+      "size": 15080
     },
     {
       "name": "material_41400124.png",
       "path": "material/material_41400124.png",
-      "size": 15874
+      "size": 15664
     },
     {
       "name": "material_41400134.png",
       "path": "material/material_41400134.png",
-      "size": 28136
+      "size": 27790
     },
     {
       "name": "material_41400144.png",
       "path": "material/material_41400144.png",
-      "size": 20618
+      "size": 20776
     },
     {
       "name": "material_41400154.png",
       "path": "material/material_41400154.png",
-      "size": 19014
+      "size": 19022
     },
     {
       "name": "material_41400164.png",
       "path": "material/material_41400164.png",
-      "size": 16188
+      "size": 16084
     },
     {
       "name": "material_41400174.png",
       "path": "material/material_41400174.png",
-      "size": 17692
+      "size": 17784
     },
     {
       "name": "material_41400184.png",
       "path": "material/material_41400184.png",
-      "size": 22868
+      "size": 22722
     },
     {
       "name": "material_41400194.png",
       "path": "material/material_41400194.png",
-      "size": 18300
+      "size": 18166
     },
     {
       "name": "material_41400204.png",
       "path": "material/material_41400204.png",
-      "size": 16942
+      "size": 16850
     },
     {
       "name": "material_41400214.png",
       "path": "material/material_41400214.png",
-      "size": 19806
+      "size": 19862
     },
     {
       "name": "material_41400224.png",
       "path": "material/material_41400224.png",
-      "size": 21968
+      "size": 22154
     },
     {
       "name": "material_41400234.png",
       "path": "material/material_41400234.png",
-      "size": 13792
+      "size": 14000
     },
     {
       "name": "material_41400244.png",
       "path": "material/material_41400244.png",
-      "size": 24576
+      "size": 24052
     },
     {
       "name": "material_41400254.png",
       "path": "material/material_41400254.png",
-      "size": 27326
+      "size": 27194
     },
     {
       "name": "material_41400264.png",
       "path": "material/material_41400264.png",
-      "size": 17472
+      "size": 16774
     },
     {
       "name": "material_41400274.png",
       "path": "material/material_41400274.png",
-      "size": 28682
+      "size": 28498
     },
     {
       "name": "material_41400284.png",
       "path": "material/material_41400284.png",
-      "size": 11994
+      "size": 11162
     },
     {
       "name": "material_41400294.png",
       "path": "material/material_41400294.png",
-      "size": 10718
+      "size": 10182
     },
     {
       "name": "material_41400304.png",
       "path": "material/material_41400304.png",
-      "size": 15650
+      "size": 15364
     },
     {
       "name": "material_41400314.png",
       "path": "material/material_41400314.png",
-      "size": 11630
+      "size": 11062
     },
     {
       "name": "material_41400324.png",
       "path": "material/material_41400324.png",
-      "size": 22026
+      "size": 21378
     },
     {
       "name": "material_41400334.png",
       "path": "material/material_41400334.png",
-      "size": 22962
+      "size": 22958
     },
     {
       "name": "material_41400344.png",
       "path": "material/material_41400344.png",
-      "size": 16084
+      "size": 16214
     },
     {
       "name": "material_41400354.png",
       "path": "material/material_41400354.png",
-      "size": 30468
+      "size": 30470
     },
     {
       "name": "material_41400364.png",
@@ -470,157 +470,157 @@
     {
       "name": "material_42300010.png",
       "path": "material/material_42300010.png",
-      "size": 10890
+      "size": 9862
     },
     {
       "name": "material_42300020.png",
       "path": "material/material_42300020.png",
-      "size": 11548
+      "size": 11262
     },
     {
       "name": "material_42300030.png",
       "path": "material/material_42300030.png",
-      "size": 18656
+      "size": 18704
     },
     {
       "name": "material_42300040.png",
       "path": "material/material_42300040.png",
-      "size": 14182
+      "size": 13522
     },
     {
       "name": "material_42300050.png",
       "path": "material/material_42300050.png",
-      "size": 17232
+      "size": 16934
     },
     {
       "name": "material_42300060.png",
       "path": "material/material_42300060.png",
-      "size": 14638
+      "size": 14528
     },
     {
       "name": "material_42300070.png",
       "path": "material/material_42300070.png",
-      "size": 13296
+      "size": 12584
     },
     {
       "name": "material_42300080.png",
       "path": "material/material_42300080.png",
-      "size": 13946
+      "size": 12394
     },
     {
       "name": "material_42300090.png",
       "path": "material/material_42300090.png",
-      "size": 13168
+      "size": 12626
     },
     {
       "name": "material_42300100.png",
       "path": "material/material_42300100.png",
-      "size": 16844
+      "size": 16786
     },
     {
       "name": "material_42300110.png",
       "path": "material/material_42300110.png",
-      "size": 12044
+      "size": 12218
     },
     {
       "name": "material_42300120.png",
       "path": "material/material_42300120.png",
-      "size": 19928
+      "size": 19776
     },
     {
       "name": "material_42310010.png",
       "path": "material/material_42310010.png",
-      "size": 13318
+      "size": 13452
     },
     {
       "name": "material_42310020.png",
       "path": "material/material_42310020.png",
-      "size": 17482
+      "size": 17330
     },
     {
       "name": "material_42310030.png",
       "path": "material/material_42310030.png",
-      "size": 15480
+      "size": 15456
     },
     {
       "name": "material_42310040.png",
       "path": "material/material_42310040.png",
-      "size": 16672
+      "size": 16550
     },
     {
       "name": "material_42310050.png",
       "path": "material/material_42310050.png",
-      "size": 20270
+      "size": 19944
     },
     {
       "name": "material_42310060.png",
       "path": "material/material_42310060.png",
-      "size": 14202
+      "size": 14052
     },
     {
       "name": "material_42310070.png",
       "path": "material/material_42310070.png",
-      "size": 15372
+      "size": 15166
     },
     {
       "name": "material_42310080.png",
       "path": "material/material_42310080.png",
-      "size": 13774
+      "size": 14150
     },
     {
       "name": "material_42310090.png",
       "path": "material/material_42310090.png",
-      "size": 22084
+      "size": 21754
     },
     {
       "name": "material_42310100.png",
       "path": "material/material_42310100.png",
-      "size": 12080
+      "size": 11974
     },
     {
       "name": "material_42310110.png",
       "path": "material/material_42310110.png",
-      "size": 10378
+      "size": 10138
     },
     {
       "name": "material_42310120.png",
       "path": "material/material_42310120.png",
-      "size": 10068
+      "size": 9166
     },
     {
       "name": "material_42310130.png",
       "path": "material/material_42310130.png",
-      "size": 13318
+      "size": 12584
     },
     {
       "name": "material_42310140.png",
       "path": "material/material_42310140.png",
-      "size": 13050
+      "size": 12948
     },
     {
       "name": "material_42310150.png",
       "path": "material/material_42310150.png",
-      "size": 15044
+      "size": 14932
     },
     {
       "name": "material_42310160.png",
       "path": "material/material_42310160.png",
-      "size": 7634
+      "size": 7438
     },
     {
       "name": "material_42310170.png",
       "path": "material/material_42310170.png",
-      "size": 17264
+      "size": 16966
     },
     {
       "name": "material_42310180.png",
       "path": "material/material_42310180.png",
-      "size": 8104
+      "size": 8010
     },
     {
       "name": "material_42310190.png",
       "path": "material/material_42310190.png",
-      "size": 13806
+      "size": 13256
     },
     {
       "name": "material_42310200.png",
@@ -630,42 +630,42 @@
     {
       "name": "material_42310210.png",
       "path": "material/material_42310210.png",
-      "size": 13578
+      "size": 13390
     },
     {
       "name": "material_42310220.png",
       "path": "material/material_42310220.png",
-      "size": 18502
+      "size": 17890
     },
     {
       "name": "material_42310230.png",
       "path": "material/material_42310230.png",
-      "size": 13612
+      "size": 12920
     },
     {
       "name": "material_42310240.png",
       "path": "material/material_42310240.png",
-      "size": 10234
+      "size": 9394
     },
     {
       "name": "material_42600010.png",
       "path": "material/material_42600010.png",
-      "size": 9136
+      "size": 7092
     },
     {
       "name": "material_42600020.png",
       "path": "material/material_42600020.png",
-      "size": 12140
+      "size": 10912
     },
     {
       "name": "material_42600021.png",
       "path": "material/material_42600021.png",
-      "size": 17080
+      "size": 16622
     },
     {
       "name": "material_42600022.png",
       "path": "material/material_42600022.png",
-      "size": 22042
+      "size": 21864
     },
     {
       "name": "material_42600023.png",
@@ -675,317 +675,317 @@
     {
       "name": "material_42601010.png",
       "path": "material/material_42601010.png",
-      "size": 27510
+      "size": 27068
     },
     {
       "name": "material_42601020.png",
       "path": "material/material_42601020.png",
-      "size": 9826
+      "size": 8442
     },
     {
       "name": "material_42601030.png",
       "path": "material/material_42601030.png",
-      "size": 8864
+      "size": 7456
     },
     {
       "name": "material_42601040.png",
       "path": "material/material_42601040.png",
-      "size": 13514
+      "size": 11764
     },
     {
       "name": "material_42601050.png",
       "path": "material/material_42601050.png",
-      "size": 9504
+      "size": 7284
     },
     {
       "name": "material_42601060.png",
       "path": "material/material_42601060.png",
-      "size": 14378
+      "size": 12876
     },
     {
       "name": "material_42601070.png",
       "path": "material/material_42601070.png",
-      "size": 12382
+      "size": 11126
     },
     {
       "name": "material_42601080.png",
       "path": "material/material_42601080.png",
-      "size": 18330
+      "size": 17434
     },
     {
       "name": "material_42601090.png",
       "path": "material/material_42601090.png",
-      "size": 14010
+      "size": 12518
     },
     {
       "name": "material_42601100.png",
       "path": "material/material_42601100.png",
-      "size": 13238
+      "size": 12950
     },
     {
       "name": "material_42601110.png",
       "path": "material/material_42601110.png",
-      "size": 18972
+      "size": 18654
     },
     {
       "name": "material_42601120.png",
       "path": "material/material_42601120.png",
-      "size": 12070
+      "size": 12062
     },
     {
       "name": "material_42601130.png",
       "path": "material/material_42601130.png",
-      "size": 17506
+      "size": 16822
     },
     {
       "name": "material_42601140.png",
       "path": "material/material_42601140.png",
-      "size": 14696
+      "size": 14228
     },
     {
       "name": "material_42601150.png",
       "path": "material/material_42601150.png",
-      "size": 10430
+      "size": 10140
     },
     {
       "name": "material_42601160.png",
       "path": "material/material_42601160.png",
-      "size": 15458
+      "size": 14642
     },
     {
       "name": "material_42601170.png",
       "path": "material/material_42601170.png",
-      "size": 20074
+      "size": 20090
     },
     {
       "name": "material_42601180.png",
       "path": "material/material_42601180.png",
-      "size": 12346
+      "size": 11536
     },
     {
       "name": "material_42601190.png",
       "path": "material/material_42601190.png",
-      "size": 13102
+      "size": 12006
     },
     {
       "name": "material_42601200.png",
       "path": "material/material_42601200.png",
-      "size": 7426
+      "size": 6668
     },
     {
       "name": "material_42601210.png",
       "path": "material/material_42601210.png",
-      "size": 9454
+      "size": 9012
     },
     {
       "name": "material_42601220.png",
       "path": "material/material_42601220.png",
-      "size": 13600
+      "size": 13024
     },
     {
       "name": "material_42601230.png",
       "path": "material/material_42601230.png",
-      "size": 14010
+      "size": 13758
     },
     {
       "name": "material_42601240.png",
       "path": "material/material_42601240.png",
-      "size": 25500
+      "size": 25762
     },
     {
       "name": "material_42601250.png",
       "path": "material/material_42601250.png",
-      "size": 20956
+      "size": 20912
     },
     {
       "name": "material_42601260.png",
       "path": "material/material_42601260.png",
-      "size": 12246
+      "size": 12090
     },
     {
       "name": "material_42601270.png",
       "path": "material/material_42601270.png",
-      "size": 6850
+      "size": 6190
     },
     {
       "name": "material_42601280.png",
       "path": "material/material_42601280.png",
-      "size": 10674
+      "size": 10394
     },
     {
       "name": "material_42601290.png",
       "path": "material/material_42601290.png",
-      "size": 11242
+      "size": 11348
     },
     {
       "name": "material_42601300.png",
       "path": "material/material_42601300.png",
-      "size": 13898
+      "size": 13958
     },
     {
       "name": "material_42601310.png",
       "path": "material/material_42601310.png",
-      "size": 25568
+      "size": 25604
     },
     {
       "name": "material_42601320.png",
       "path": "material/material_42601320.png",
-      "size": 11876
+      "size": 11376
     },
     {
       "name": "material_42601340.png",
       "path": "material/material_42601340.png",
-      "size": 10296
+      "size": 9912
     },
     {
       "name": "material_42601350.png",
       "path": "material/material_42601350.png",
-      "size": 9006
+      "size": 8878
     },
     {
       "name": "material_42601360.png",
       "path": "material/material_42601360.png",
-      "size": 12608
+      "size": 12208
     },
     {
       "name": "material_42601370.png",
       "path": "material/material_42601370.png",
-      "size": 5616
+      "size": 5296
     },
     {
       "name": "material_42601380.png",
       "path": "material/material_42601380.png",
-      "size": 17362
+      "size": 16864
     },
     {
       "name": "material_42601390.png",
       "path": "material/material_42601390.png",
-      "size": 11940
+      "size": 11586
     },
     {
       "name": "material_42601400.png",
       "path": "material/material_42601400.png",
-      "size": 8950
+      "size": 8208
     },
     {
       "name": "material_42601410.png",
       "path": "material/material_42601410.png",
-      "size": 10446
+      "size": 9708
     },
     {
       "name": "material_42601420.png",
       "path": "material/material_42601420.png",
-      "size": 5152
+      "size": 4820
     },
     {
       "name": "material_42601430.png",
       "path": "material/material_42601430.png",
-      "size": 7934
+      "size": 7514
     },
     {
       "name": "material_42601440.png",
       "path": "material/material_42601440.png",
-      "size": 20626
+      "size": 20640
     },
     {
       "name": "material_42601450.png",
       "path": "material/material_42601450.png",
-      "size": 12566
+      "size": 12444
     },
     {
       "name": "material_42601460.png",
       "path": "material/material_42601460.png",
-      "size": 8324
+      "size": 7668
     },
     {
       "name": "material_42601470.png",
       "path": "material/material_42601470.png",
-      "size": 9540
+      "size": 9214
     },
     {
       "name": "material_42601480.png",
       "path": "material/material_42601480.png",
-      "size": 15060
+      "size": 14548
     },
     {
       "name": "material_42601490.png",
       "path": "material/material_42601490.png",
-      "size": 16278
+      "size": 16612
     },
     {
       "name": "material_42601500.png",
       "path": "material/material_42601500.png",
-      "size": 19646
+      "size": 19696
     },
     {
       "name": "material_42601510.png",
       "path": "material/material_42601510.png",
-      "size": 12776
+      "size": 11442
     },
     {
       "name": "material_42601530.png",
       "path": "material/material_42601530.png",
-      "size": 17400
+      "size": 17484
     },
     {
       "name": "material_42601540.png",
       "path": "material/material_42601540.png",
-      "size": 7056
+      "size": 6774
     },
     {
       "name": "material_42601550.png",
       "path": "material/material_42601550.png",
-      "size": 10098
+      "size": 8890
     },
     {
       "name": "material_42601560.png",
       "path": "material/material_42601560.png",
-      "size": 24744
+      "size": 24552
     },
     {
       "name": "material_42601570.png",
       "path": "material/material_42601570.png",
-      "size": 17902
+      "size": 17464
     },
     {
       "name": "material_42601580.png",
       "path": "material/material_42601580.png",
-      "size": 17174
+      "size": 16452
     },
     {
       "name": "material_42601590.png",
       "path": "material/material_42601590.png",
-      "size": 11782
+      "size": 11466
     },
     {
       "name": "material_42601600.png",
       "path": "material/material_42601600.png",
-      "size": 10864
+      "size": 10476
     },
     {
       "name": "material_42601610.png",
       "path": "material/material_42601610.png",
-      "size": 11156
+      "size": 10906
     },
     {
       "name": "material_42601620.png",
       "path": "material/material_42601620.png",
-      "size": 9590
+      "size": 9206
     },
     {
       "name": "material_42601630.png",
       "path": "material/material_42601630.png",
-      "size": 12024
+      "size": 11804
     },
     {
       "name": "material_42601640.png",
       "path": "material/material_42601640.png",
-      "size": 10350
+      "size": 10158
     },
     {
       "name": "material_42601650.png",
       "path": "material/material_42601650.png",
-      "size": 19574
+      "size": 19356
     },
     {
       "name": "material_42601660.png",
@@ -1045,242 +1045,242 @@
     {
       "name": "material_43010001.png",
       "path": "material/material_43010001.png",
-      "size": 25050
+      "size": 24774
     },
     {
       "name": "material_43010002.png",
       "path": "material/material_43010002.png",
-      "size": 27730
+      "size": 27404
     },
     {
       "name": "material_43010003.png",
       "path": "material/material_43010003.png",
-      "size": 25314
+      "size": 24750
     },
     {
       "name": "material_43010004.png",
       "path": "material/material_43010004.png",
-      "size": 27200
+      "size": 26680
     },
     {
       "name": "material_43020001.png",
       "path": "material/material_43020001.png",
-      "size": 10976
+      "size": 10442
     },
     {
       "name": "material_43020002.png",
       "path": "material/material_43020002.png",
-      "size": 12100
+      "size": 11644
     },
     {
       "name": "material_43020003.png",
       "path": "material/material_43020003.png",
-      "size": 12016
+      "size": 11730
     },
     {
       "name": "material_43020004.png",
       "path": "material/material_43020004.png",
-      "size": 12402
+      "size": 11784
     },
     {
       "name": "material_43020011.png",
       "path": "material/material_43020011.png",
-      "size": 7542
+      "size": 7514
     },
     {
       "name": "material_43020012.png",
       "path": "material/material_43020012.png",
-      "size": 8626
+      "size": 8532
     },
     {
       "name": "material_43020013.png",
       "path": "material/material_43020013.png",
-      "size": 7608
+      "size": 7432
     },
     {
       "name": "material_43020014.png",
       "path": "material/material_43020014.png",
-      "size": 10498
+      "size": 10282
     },
     {
       "name": "material_43020021.png",
       "path": "material/material_43020021.png",
-      "size": 7044
+      "size": 6956
     },
     {
       "name": "material_43020022.png",
       "path": "material/material_43020022.png",
-      "size": 10412
+      "size": 10196
     },
     {
       "name": "material_43020023.png",
       "path": "material/material_43020023.png",
-      "size": 12270
+      "size": 12116
     },
     {
       "name": "material_43020024.png",
       "path": "material/material_43020024.png",
-      "size": 14714
+      "size": 14614
     },
     {
       "name": "material_43020031.png",
       "path": "material/material_43020031.png",
-      "size": 11158
+      "size": 10860
     },
     {
       "name": "material_43020032.png",
       "path": "material/material_43020032.png",
-      "size": 12038
+      "size": 11824
     },
     {
       "name": "material_43020033.png",
       "path": "material/material_43020033.png",
-      "size": 15338
+      "size": 14880
     },
     {
       "name": "material_43020034.png",
       "path": "material/material_43020034.png",
-      "size": 18080
+      "size": 18032
     },
     {
       "name": "material_43020041.png",
       "path": "material/material_43020041.png",
-      "size": 15524
+      "size": 14422
     },
     {
       "name": "material_43020042.png",
       "path": "material/material_43020042.png",
-      "size": 20346
+      "size": 19764
     },
     {
       "name": "material_43020043.png",
       "path": "material/material_43020043.png",
-      "size": 20738
+      "size": 20286
     },
     {
       "name": "material_43020044.png",
       "path": "material/material_43020044.png",
-      "size": 23458
+      "size": 23170
     },
     {
       "name": "material_43020051.png",
       "path": "material/material_43020051.png",
-      "size": 11780
+      "size": 11924
     },
     {
       "name": "material_43020052.png",
       "path": "material/material_43020052.png",
-      "size": 12056
+      "size": 12264
     },
     {
       "name": "material_43020053.png",
       "path": "material/material_43020053.png",
-      "size": 16662
+      "size": 16448
     },
     {
       "name": "material_43020054.png",
       "path": "material/material_43020054.png",
-      "size": 20250
+      "size": 20066
     },
     {
       "name": "material_43021011.png",
       "path": "material/material_43021011.png",
-      "size": 5404
+      "size": 4970
     },
     {
       "name": "material_43021012.png",
       "path": "material/material_43021012.png",
-      "size": 10034
+      "size": 9384
     },
     {
       "name": "material_43021013.png",
       "path": "material/material_43021013.png",
-      "size": 16324
+      "size": 15776
     },
     {
       "name": "material_43021014.png",
       "path": "material/material_43021014.png",
-      "size": 23896
+      "size": 23448
     },
     {
       "name": "material_43021021.png",
       "path": "material/material_43021021.png",
-      "size": 6196
+      "size": 6184
     },
     {
       "name": "material_43021022.png",
       "path": "material/material_43021022.png",
-      "size": 8090
+      "size": 7968
     },
     {
       "name": "material_43021023.png",
       "path": "material/material_43021023.png",
-      "size": 18018
+      "size": 17916
     },
     {
       "name": "material_43021024.png",
       "path": "material/material_43021024.png",
-      "size": 29202
+      "size": 29304
     },
     {
       "name": "material_43021031.png",
       "path": "material/material_43021031.png",
-      "size": 10356
+      "size": 11350
     },
     {
       "name": "material_43021032.png",
       "path": "material/material_43021032.png",
-      "size": 15182
+      "size": 15172
     },
     {
       "name": "material_43021033.png",
       "path": "material/material_43021033.png",
-      "size": 22054
+      "size": 21998
     },
     {
       "name": "material_43021034.png",
       "path": "material/material_43021034.png",
-      "size": 22378
+      "size": 22404
     },
     {
       "name": "material_43021041.png",
       "path": "material/material_43021041.png",
-      "size": 12106
+      "size": 11556
     },
     {
       "name": "material_43021042.png",
       "path": "material/material_43021042.png",
-      "size": 14274
+      "size": 13170
     },
     {
       "name": "material_43021043.png",
       "path": "material/material_43021043.png",
-      "size": 20286
+      "size": 20092
     },
     {
       "name": "material_43021044.png",
       "path": "material/material_43021044.png",
-      "size": 23318
+      "size": 23486
     },
     {
       "name": "material_43021051.png",
       "path": "material/material_43021051.png",
-      "size": 11390
+      "size": 10712
     },
     {
       "name": "material_43021052.png",
       "path": "material/material_43021052.png",
-      "size": 17330
+      "size": 15662
     },
     {
       "name": "material_43021053.png",
       "path": "material/material_43021053.png",
-      "size": 22526
+      "size": 22412
     },
     {
       "name": "material_43021054.png",
       "path": "material/material_43021054.png",
-      "size": 17496
+      "size": 17402
     },
     {
       "name": "material_43022011.png",

@@ -1,11 +1,11 @@
 {
   "name": "skin",
-  "last_updated": "2026-12-20T10:48:58Z",
+  "last_updated": "2026-12-20T11:03:27Z",
   "files": [
     {
       "name": "「为你闪烁的星光」.png",
       "path": "skin/ornament/「为你闪烁的星光」.png",
-      "size": 7556
+      "size": 7902
     },
     {
       "name": "「予你微光的星辉」.png",
@@ -15,12 +15,12 @@
     {
       "name": "「伴你同行的星轨」.png",
       "path": "skin/ornament/「伴你同行的星轨」.png",
-      "size": 9098
+      "size": 9140
     },
     {
       "name": "「穿行昼夜的自由之鸽」.png",
       "path": "skin/ornament/「穿行昼夜的自由之鸽」.png",
-      "size": 4560
+      "size": 4524
     },
     {
       "name": "不复往昔.png",
@@ -30,117 +30,117 @@
     {
       "name": "云中雀.png",
       "path": "skin/ornament/云中雀.png",
-      "size": 5274
+      "size": 4632
     },
     {
       "name": "云岚疏影.png",
       "path": "skin/ornament/云岚疏影.png",
-      "size": 3806
+      "size": 3772
     },
     {
       "name": "何处梦清辉.png",
       "path": "skin/ornament/何处梦清辉.png",
-      "size": 5502
+      "size": 5486
     },
     {
       "name": "凯旋时刻.png",
       "path": "skin/fly/凯旋时刻.png",
-      "size": 8664
+      "size": 8504
     },
     {
       "name": "千技成锋.png",
       "path": "skin/weapon/千技成锋.png",
-      "size": 15696
+      "size": 15662
     },
     {
       "name": "叱妖诰.png",
       "path": "skin/role/叱妖诰.png",
-      "size": 78506
+      "size": 63932
     },
     {
       "name": "呢绒梦.png",
       "path": "skin/role/呢绒梦.png",
-      "size": 69110
+      "size": 54958
     },
     {
       "name": "城市午茶.png",
       "path": "skin/role/城市午茶.png",
-      "size": 81294
+      "size": 64130
     },
     {
       "name": "夏日旖旎.png",
       "path": "skin/role/夏日旖旎.png",
-      "size": 76712
+      "size": 62926
     },
     {
       "name": "大海的馈赠.png",
       "path": "skin/weapon/大海的馈赠.png",
-      "size": 8654
+      "size": 8664
     },
     {
       "name": "宿雪玄猫.png",
       "path": "skin/ornament/宿雪玄猫.png",
-      "size": 4328
+      "size": 3906
     },
     {
       "name": "布是偶.png",
       "path": "skin/ornament/布是偶.png",
-      "size": 5382
+      "size": 5332
     },
     {
       "name": "心之锚.png",
       "path": "skin/weapon/心之锚.png",
-      "size": 8420
+      "size": 8262
     },
     {
       "name": "心象佩枪.png",
       "path": "skin/weapon/心象佩枪.png",
-      "size": 6620
+      "size": 6652
     },
     {
       "name": "心象臂铠.png",
       "path": "skin/weapon/心象臂铠.png",
-      "size": 8786
+      "size": 8802
     },
     {
       "name": "心象迅刀.png",
       "path": "skin/weapon/心象迅刀.png",
-      "size": 8134
+      "size": 8042
     },
     {
       "name": "心象长刃.png",
       "path": "skin/weapon/心象长刃.png",
-      "size": 7310
+      "size": 7312
     },
     {
       "name": "心象音感仪.png",
       "path": "skin/weapon/心象音感仪.png",
-      "size": 11394
+      "size": 11624
     },
     {
       "name": "承春.png",
       "path": "skin/ornament/承春.png",
-      "size": 8666
+      "size": 8644
     },
     {
       "name": "折映万彩.png",
       "path": "skin/ornament/折映万彩.png",
-      "size": 4658
+      "size": 4638
     },
     {
       "name": "摘桂之人.png",
       "path": "skin/fly/摘桂之人.png",
-      "size": 7614
+      "size": 7460
     },
     {
       "name": "无念.png",
       "path": "skin/ornament/无念.png",
-      "size": 7256
+      "size": 7226
     },
     {
       "name": "星海的一角.png",
       "path": "skin/ornament/星海的一角.png",
-      "size": 8222
+      "size": 8216
     },
     {
       "name": "星火永明.png",
@@ -150,47 +150,47 @@
     {
       "name": "映照万音的星彩.png",
       "path": "skin/ornament/映照万音的星彩.png",
-      "size": 12120
+      "size": 12056
     },
     {
       "name": "晴日.png",
       "path": "skin/fly/晴日.png",
-      "size": 9054
+      "size": 8640
     },
     {
       "name": "月沉霜.png",
       "path": "skin/role/月沉霜.png",
-      "size": 86498
+      "size": 72234
     },
     {
       "name": "枕霞间.png",
       "path": "skin/ornament/枕霞间.png",
-      "size": 7436
+      "size": 7312
     },
     {
       "name": "桂枝宁芙.png",
       "path": "skin/role/桂枝宁芙.png",
-      "size": 77040
+      "size": 64480
     },
     {
       "name": "桃夭灼灼.png",
       "path": "skin/role/桃夭灼灼.png",
-      "size": 65526
+      "size": 46930
     },
     {
       "name": "桃夭灼灼.png",
       "path": "skin/weapon/桃夭灼灼.png",
-      "size": 7654
+      "size": 7506
     },
     {
       "name": "沉琉璃.png",
       "path": "skin/ornament/沉琉璃.png",
-      "size": 4554
+      "size": 4622
     },
     {
       "name": "灼樱.png",
       "path": "skin/ornament/灼樱.png",
-      "size": 3428
+      "size": 3478
     },
     {
       "name": "热烈金羽.png",
@@ -200,42 +200,42 @@
     {
       "name": "爪垫指挥家.png",
       "path": "skin/ornament/爪垫指挥家.png",
-      "size": 7224
+      "size": 6954
     },
     {
       "name": "筑昼辉砾.png",
       "path": "skin/calabash/筑昼辉砾.png",
-      "size": 9764
+      "size": 9842
     },
     {
       "name": "缀星纺宙之缍.png",
       "path": "skin/fly/缀星纺宙之缍.png",
-      "size": 10670
+      "size": 10246
     },
     {
       "name": "茜色天空.png",
       "path": "skin/fly/茜色天空.png",
-      "size": 8562
+      "size": 7942
     },
     {
       "name": "荆辉黎明.png",
       "path": "skin/fly/荆辉黎明.png",
-      "size": 10400
+      "size": 9470
     },
     {
       "name": "薄荷糖.png",
       "path": "skin/role/薄荷糖.png",
-      "size": 77362
+      "size": 65280
     },
     {
       "name": "蜜桃冰.png",
       "path": "skin/role/蜜桃冰.png",
-      "size": 82034
+      "size": 66996
     },
     {
       "name": "达妮娅玩偶.png",
       "path": "skin/ornament/达妮娅玩偶.png",
-      "size": 5946
+      "size": 5578
     },
     {
       "name": "酣眠喵喵.png",
@@ -250,12 +250,12 @@
     {
       "name": "雪绒豹豹.png",
       "path": "skin/ornament/雪绒豹豹.png",
-      "size": 5262
+      "size": 4874
     },
     {
       "name": "频录装置.png",
       "path": "skin/calabash/频录装置.png",
-      "size": 9418
+      "size": 9516
     }
   ],
   "subdirectories": [

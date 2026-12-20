@@ -1,126 +1,126 @@
 {
   "name": "waves_weapon",
-  "last_updated": "2026-12-20T10:48:58Z",
+  "last_updated": "2026-12-20T11:03:27Z",
   "files": [
     {
       "name": "weapon_21010011.png",
       "path": "waves_weapon/weapon_21010011.png",
-      "size": 8184
+      "size": 7786
     },
     {
       "name": "weapon_21010012.png",
       "path": "waves_weapon/weapon_21010012.png",
-      "size": 9154
+      "size": 8742
     },
     {
       "name": "weapon_21010013.png",
       "path": "waves_weapon/weapon_21010013.png",
-      "size": 8662
+      "size": 7600
     },
     {
       "name": "weapon_21010015.png",
       "path": "waves_weapon/weapon_21010015.png",
-      "size": 13218
+      "size": 12664
     },
     {
       "name": "weapon_21010016.png",
       "path": "waves_weapon/weapon_21010016.png",
-      "size": 13124
+      "size": 12340
     },
     {
       "name": "weapon_21010023.png",
       "path": "waves_weapon/weapon_21010023.png",
-      "size": 9062
+      "size": 9146
     },
     {
       "name": "weapon_21010024.png",
       "path": "waves_weapon/weapon_21010024.png",
-      "size": 10008
+      "size": 9180
     },
     {
       "name": "weapon_21010026.png",
       "path": "waves_weapon/weapon_21010026.png",
-      "size": 16760
+      "size": 16772
     },
     {
       "name": "weapon_21010034.png",
       "path": "waves_weapon/weapon_21010034.png",
-      "size": 9366
+      "size": 8828
     },
     {
       "name": "weapon_21010036.png",
       "path": "waves_weapon/weapon_21010036.png",
-      "size": 14554
+      "size": 13672
     },
     {
       "name": "weapon_21010043.png",
       "path": "waves_weapon/weapon_21010043.png",
-      "size": 9112
+      "size": 8702
     },
     {
       "name": "weapon_21010044.png",
       "path": "waves_weapon/weapon_21010044.png",
-      "size": 9780
+      "size": 9632
     },
     {
       "name": "weapon_21010045.png",
       "path": "waves_weapon/weapon_21010045.png",
-      "size": 16076
+      "size": 15502
     },
     {
       "name": "weapon_21010046.png",
       "path": "waves_weapon/weapon_21010046.png",
-      "size": 28098
+      "size": 28006
     },
     {
       "name": "weapon_21010053.png",
       "path": "waves_weapon/weapon_21010053.png",
-      "size": 9182
+      "size": 8874
     },
     {
       "name": "weapon_21010056.png",
       "path": "waves_weapon/weapon_21010056.png",
-      "size": 27810
+      "size": 27912
     },
     {
       "name": "weapon_21010063.png",
       "path": "waves_weapon/weapon_21010063.png",
-      "size": 15572
+      "size": 15698
     },
     {
       "name": "weapon_21010064.png",
       "path": "waves_weapon/weapon_21010064.png",
-      "size": 10300
+      "size": 10216
     },
     {
       "name": "weapon_21010066.png",
       "path": "waves_weapon/weapon_21010066.png",
-      "size": 41234
+      "size": 41124
     },
     {
       "name": "weapon_21010074.png",
       "path": "waves_weapon/weapon_21010074.png",
-      "size": 9340
+      "size": 8704
     },
     {
       "name": "weapon_21010076.png",
       "path": "waves_weapon/weapon_21010076.png",
-      "size": 33402
+      "size": 33306
     },
     {
       "name": "weapon_21010084.png",
       "path": "waves_weapon/weapon_21010084.png",
-      "size": 13386
+      "size": 13068
     },
     {
       "name": "weapon_21010094.png",
       "path": "waves_weapon/weapon_21010094.png",
-      "size": 12616
+      "size": 12516
     },
     {
       "name": "weapon_21010104.png",
       "path": "waves_weapon/weapon_21010104.png",
-      "size": 13154
+      "size": 13048
     },
     {
       "name": "weapon_21010114.png",
@@ -130,247 +130,247 @@
     {
       "name": "weapon_21020011.png",
       "path": "waves_weapon/weapon_21020011.png",
-      "size": 10312
+      "size": 9712
     },
     {
       "name": "weapon_21020012.png",
       "path": "waves_weapon/weapon_21020012.png",
-      "size": 11394
+      "size": 10846
     },
     {
       "name": "weapon_21020013.png",
       "path": "waves_weapon/weapon_21020013.png",
-      "size": 10262
+      "size": 9436
     },
     {
       "name": "weapon_21020015.png",
       "path": "waves_weapon/weapon_21020015.png",
-      "size": 13302
+      "size": 13076
     },
     {
       "name": "weapon_21020016.png",
       "path": "waves_weapon/weapon_21020016.png",
-      "size": 17540
+      "size": 17462
     },
     {
       "name": "weapon_21020017.png",
       "path": "waves_weapon/weapon_21020017.png",
-      "size": 15862
+      "size": 15586
     },
     {
       "name": "weapon_21020023.png",
       "path": "waves_weapon/weapon_21020023.png",
-      "size": 10406
+      "size": 9708
     },
     {
       "name": "weapon_21020024.png",
       "path": "waves_weapon/weapon_21020024.png",
-      "size": 11412
+      "size": 11054
     },
     {
       "name": "weapon_21020026.png",
       "path": "waves_weapon/weapon_21020026.png",
-      "size": 19006
+      "size": 18764
     },
     {
       "name": "weapon_21020034.png",
       "path": "waves_weapon/weapon_21020034.png",
-      "size": 10756
+      "size": 10328
     },
     {
       "name": "weapon_21020036.png",
       "path": "waves_weapon/weapon_21020036.png",
-      "size": 21190
+      "size": 20972
     },
     {
       "name": "weapon_21020043.png",
       "path": "waves_weapon/weapon_21020043.png",
-      "size": 12348
+      "size": 11762
     },
     {
       "name": "weapon_21020044.png",
       "path": "waves_weapon/weapon_21020044.png",
-      "size": 13212
+      "size": 12930
     },
     {
       "name": "weapon_21020045.png",
       "path": "waves_weapon/weapon_21020045.png",
-      "size": 16130
+      "size": 15950
     },
     {
       "name": "weapon_21020046.png",
       "path": "waves_weapon/weapon_21020046.png",
-      "size": 18586
+      "size": 18366
     },
     {
       "name": "weapon_21020053.png",
       "path": "waves_weapon/weapon_21020053.png",
-      "size": 11906
+      "size": 11302
     },
     {
       "name": "weapon_21020056.png",
       "path": "waves_weapon/weapon_21020056.png",
-      "size": 32822
+      "size": 32692
     },
     {
       "name": "weapon_21020064.png",
       "path": "waves_weapon/weapon_21020064.png",
-      "size": 12156
+      "size": 11868
     },
     {
       "name": "weapon_21020066.png",
       "path": "waves_weapon/weapon_21020066.png",
-      "size": 19760
+      "size": 18678
     },
     {
       "name": "weapon_21020074.png",
       "path": "waves_weapon/weapon_21020074.png",
-      "size": 11886
+      "size": 11460
     },
     {
       "name": "weapon_21020076.png",
       "path": "waves_weapon/weapon_21020076.png",
-      "size": 33266
+      "size": 33232
     },
     {
       "name": "weapon_21020084.png",
       "path": "waves_weapon/weapon_21020084.png",
-      "size": 13642
+      "size": 12994
     },
     {
       "name": "weapon_21020086.png",
       "path": "waves_weapon/weapon_21020086.png",
-      "size": 30464
+      "size": 30314
     },
     {
       "name": "weapon_21020094.png",
       "path": "waves_weapon/weapon_21020094.png",
-      "size": 11716
+      "size": 11634
     },
     {
       "name": "weapon_21020096.png",
       "path": "waves_weapon/weapon_21020096.png",
-      "size": 24942
+      "size": 24892
     },
     {
       "name": "weapon_21020104.png",
       "path": "waves_weapon/weapon_21020104.png",
-      "size": 15352
+      "size": 15022
     },
     {
       "name": "weapon_21020106.png",
       "path": "waves_weapon/weapon_21020106.png",
-      "size": 31814
+      "size": 31544
     },
     {
       "name": "weapon_21020107.png",
       "path": "waves_weapon/weapon_21020107.png",
-      "size": 36884
+      "size": 36944
     },
     {
       "name": "weapon_21030011.png",
       "path": "waves_weapon/weapon_21030011.png",
-      "size": 8742
+      "size": 7690
     },
     {
       "name": "weapon_21030012.png",
       "path": "waves_weapon/weapon_21030012.png",
-      "size": 8830
+      "size": 8476
     },
     {
       "name": "weapon_21030013.png",
       "path": "waves_weapon/weapon_21030013.png",
-      "size": 9180
+      "size": 8142
     },
     {
       "name": "weapon_21030015.png",
       "path": "waves_weapon/weapon_21030015.png",
-      "size": 9714
+      "size": 9386
     },
     {
       "name": "weapon_21030016.png",
       "path": "waves_weapon/weapon_21030016.png",
-      "size": 12406
+      "size": 12312
     },
     {
       "name": "weapon_21030023.png",
       "path": "waves_weapon/weapon_21030023.png",
-      "size": 8532
+      "size": 8118
     },
     {
       "name": "weapon_21030024.png",
       "path": "waves_weapon/weapon_21030024.png",
-      "size": 10140
+      "size": 8836
     },
     {
       "name": "weapon_21030026.png",
       "path": "waves_weapon/weapon_21030026.png",
-      "size": 12550
+      "size": 12754
     },
     {
       "name": "weapon_21030034.png",
       "path": "waves_weapon/weapon_21030034.png",
-      "size": 9394
+      "size": 8842
     },
     {
       "name": "weapon_21030036.png",
       "path": "waves_weapon/weapon_21030036.png",
-      "size": 22698
+      "size": 22492
     },
     {
       "name": "weapon_21030043.png",
       "path": "waves_weapon/weapon_21030043.png",
-      "size": 9238
+      "size": 8230
     },
     {
       "name": "weapon_21030044.png",
       "path": "waves_weapon/weapon_21030044.png",
-      "size": 9338
+      "size": 8620
     },
     {
       "name": "weapon_21030045.png",
       "path": "waves_weapon/weapon_21030045.png",
-      "size": 10958
+      "size": 10732
     },
     {
       "name": "weapon_21030046.png",
       "path": "waves_weapon/weapon_21030046.png",
-      "size": 24324
+      "size": 24108
     },
     {
       "name": "weapon_21030053.png",
       "path": "waves_weapon/weapon_21030053.png",
-      "size": 10430
+      "size": 9616
     },
     {
       "name": "weapon_21030056.png",
       "path": "waves_weapon/weapon_21030056.png",
-      "size": 22564
+      "size": 21682
     },
     {
       "name": "weapon_21030064.png",
       "path": "waves_weapon/weapon_21030064.png",
-      "size": 9224
+      "size": 8844
     },
     {
       "name": "weapon_21030066.png",
       "path": "waves_weapon/weapon_21030066.png",
-      "size": 22484
+      "size": 22566
     },
     {
       "name": "weapon_21030074.png",
       "path": "waves_weapon/weapon_21030074.png",
-      "size": 10354
+      "size": 10200
     },
     {
       "name": "weapon_21030076.png",
       "path": "waves_weapon/weapon_21030076.png",
-      "size": 15824
+      "size": 16038
     },
     {
       "name": "weapon_21030084.png",
       "path": "waves_weapon/weapon_21030084.png",
-      "size": 10210
+      "size": 10048
     },
     {
       "name": "weapon_21030086.png",
@@ -380,262 +380,262 @@
     {
       "name": "weapon_21030094.png",
       "path": "waves_weapon/weapon_21030094.png",
-      "size": 9084
+      "size": 8952
     },
     {
       "name": "weapon_21030104.png",
       "path": "waves_weapon/weapon_21030104.png",
-      "size": 9906
+      "size": 9834
     },
     {
       "name": "weapon_21040011.png",
       "path": "waves_weapon/weapon_21040011.png",
-      "size": 10050
+      "size": 8868
     },
     {
       "name": "weapon_21040012.png",
       "path": "waves_weapon/weapon_21040012.png",
-      "size": 9844
+      "size": 9004
     },
     {
       "name": "weapon_21040013.png",
       "path": "waves_weapon/weapon_21040013.png",
-      "size": 8312
+      "size": 8314
     },
     {
       "name": "weapon_21040015.png",
       "path": "waves_weapon/weapon_21040015.png",
-      "size": 12248
+      "size": 11974
     },
     {
       "name": "weapon_21040016.png",
       "path": "waves_weapon/weapon_21040016.png",
-      "size": 11648
+      "size": 11334
     },
     {
       "name": "weapon_21040023.png",
       "path": "waves_weapon/weapon_21040023.png",
-      "size": 9462
+      "size": 8734
     },
     {
       "name": "weapon_21040024.png",
       "path": "waves_weapon/weapon_21040024.png",
-      "size": 12266
+      "size": 11308
     },
     {
       "name": "weapon_21040026.png",
       "path": "waves_weapon/weapon_21040026.png",
-      "size": 20738
+      "size": 20282
     },
     {
       "name": "weapon_21040034.png",
       "path": "waves_weapon/weapon_21040034.png",
-      "size": 10270
+      "size": 9656
     },
     {
       "name": "weapon_21040036.png",
       "path": "waves_weapon/weapon_21040036.png",
-      "size": 14416
+      "size": 14222
     },
     {
       "name": "weapon_21040043.png",
       "path": "waves_weapon/weapon_21040043.png",
-      "size": 9514
+      "size": 8490
     },
     {
       "name": "weapon_21040044.png",
       "path": "waves_weapon/weapon_21040044.png",
-      "size": 9688
+      "size": 8868
     },
     {
       "name": "weapon_21040045.png",
       "path": "waves_weapon/weapon_21040045.png",
-      "size": 15090
+      "size": 14648
     },
     {
       "name": "weapon_21040046.png",
       "path": "waves_weapon/weapon_21040046.png",
-      "size": 39326
+      "size": 39218
     },
     {
       "name": "weapon_21040053.png",
       "path": "waves_weapon/weapon_21040053.png",
-      "size": 10074
+      "size": 9464
     },
     {
       "name": "weapon_21040056.png",
       "path": "waves_weapon/weapon_21040056.png",
-      "size": 31322
+      "size": 30462
     },
     {
       "name": "weapon_21040064.png",
       "path": "waves_weapon/weapon_21040064.png",
-      "size": 9610
+      "size": 8596
     },
     {
       "name": "weapon_21040066.png",
       "path": "waves_weapon/weapon_21040066.png",
-      "size": 38890
+      "size": 38668
     },
     {
       "name": "weapon_21040074.png",
       "path": "waves_weapon/weapon_21040074.png",
-      "size": 10802
+      "size": 10424
     },
     {
       "name": "weapon_21040084.png",
       "path": "waves_weapon/weapon_21040084.png",
-      "size": 12052
+      "size": 11596
     },
     {
       "name": "weapon_21040094.png",
       "path": "waves_weapon/weapon_21040094.png",
-      "size": 11224
+      "size": 10748
     },
     {
       "name": "weapon_21040104.png",
       "path": "waves_weapon/weapon_21040104.png",
-      "size": 15696
+      "size": 15284
     },
     {
       "name": "weapon_21050011.png",
       "path": "waves_weapon/weapon_21050011.png",
-      "size": 11050
+      "size": 10688
     },
     {
       "name": "weapon_21050012.png",
       "path": "waves_weapon/weapon_21050012.png",
-      "size": 11472
+      "size": 10874
     },
     {
       "name": "weapon_21050013.png",
       "path": "waves_weapon/weapon_21050013.png",
-      "size": 13236
+      "size": 12356
     },
     {
       "name": "weapon_21050015.png",
       "path": "waves_weapon/weapon_21050015.png",
-      "size": 11282
+      "size": 11166
     },
     {
       "name": "weapon_21050016.png",
       "path": "waves_weapon/weapon_21050016.png",
-      "size": 14012
+      "size": 13648
     },
     {
       "name": "weapon_21050017.png",
       "path": "waves_weapon/weapon_21050017.png",
-      "size": 15458
+      "size": 15436
     },
     {
       "name": "weapon_21050023.png",
       "path": "waves_weapon/weapon_21050023.png",
-      "size": 10492
+      "size": 9984
     },
     {
       "name": "weapon_21050024.png",
       "path": "waves_weapon/weapon_21050024.png",
-      "size": 13368
+      "size": 13064
     },
     {
       "name": "weapon_21050026.png",
       "path": "waves_weapon/weapon_21050026.png",
-      "size": 32066
+      "size": 32336
     },
     {
       "name": "weapon_21050027.png",
       "path": "waves_weapon/weapon_21050027.png",
-      "size": 17332
+      "size": 17246
     },
     {
       "name": "weapon_21050034.png",
       "path": "waves_weapon/weapon_21050034.png",
-      "size": 12534
+      "size": 12070
     },
     {
       "name": "weapon_21050036.png",
       "path": "waves_weapon/weapon_21050036.png",
-      "size": 30108
+      "size": 30082
     },
     {
       "name": "weapon_21050043.png",
       "path": "waves_weapon/weapon_21050043.png",
-      "size": 11388
+      "size": 10948
     },
     {
       "name": "weapon_21050044.png",
       "path": "waves_weapon/weapon_21050044.png",
-      "size": 12450
+      "size": 12042
     },
     {
       "name": "weapon_21050045.png",
       "path": "waves_weapon/weapon_21050045.png",
-      "size": 18450
+      "size": 18190
     },
     {
       "name": "weapon_21050046.png",
       "path": "waves_weapon/weapon_21050046.png",
-      "size": 22156
+      "size": 21956
     },
     {
       "name": "weapon_21050053.png",
       "path": "waves_weapon/weapon_21050053.png",
-      "size": 10968
+      "size": 10454
     },
     {
       "name": "weapon_21050056.png",
       "path": "waves_weapon/weapon_21050056.png",
-      "size": 28304
+      "size": 28586
     },
     {
       "name": "weapon_21050064.png",
       "path": "waves_weapon/weapon_21050064.png",
-      "size": 11514
+      "size": 11146
     },
     {
       "name": "weapon_21050066.png",
       "path": "waves_weapon/weapon_21050066.png",
-      "size": 27914
+      "size": 27816
     },
     {
       "name": "weapon_21050074.png",
       "path": "waves_weapon/weapon_21050074.png",
-      "size": 15268
+      "size": 14250
     },
     {
       "name": "weapon_21050076.png",
       "path": "waves_weapon/weapon_21050076.png",
-      "size": 36562
+      "size": 36400
     },
     {
       "name": "weapon_21050084.png",
       "path": "waves_weapon/weapon_21050084.png",
-      "size": 14870
+      "size": 14022
     },
     {
       "name": "weapon_21050086.png",
       "path": "waves_weapon/weapon_21050086.png",
-      "size": 35636
+      "size": 35536
     },
     {
       "name": "weapon_21050094.png",
       "path": "waves_weapon/weapon_21050094.png",
-      "size": 13174
+      "size": 13196
     },
     {
       "name": "weapon_21050096.png",
       "path": "waves_weapon/weapon_21050096.png",
-      "size": 38026
+      "size": 38246
     },
     {
       "name": "weapon_21050104.png",
       "path": "waves_weapon/weapon_21050104.png",
-      "size": 13908
+      "size": 13782
     },
     {
       "name": "weapon_21050116.png",
       "path": "waves_weapon/weapon_21050116.png",
-      "size": 46834
+      "size": 46778
     },
     {
       "name": "weapon_21050126.png",

@@ -1,91 +1,91 @@
 {
   "name": "monster",
-  "last_updated": "2026-12-20T10:48:58Z",
+  "last_updated": "2026-12-20T11:03:27Z",
   "files": [
     {
       "name": "monster_310000230.png",
       "path": "monster/monster_310000230.png",
-      "size": 10846
+      "size": 9438
     },
     {
       "name": "monster_310000232.png",
       "path": "monster/monster_310000232.png",
-      "size": 10846
+      "size": 9438
     },
     {
       "name": "monster_310000233.png",
       "path": "monster/monster_310000233.png",
-      "size": 10846
+      "size": 9438
     },
     {
       "name": "monster_310000290.png",
       "path": "monster/monster_310000290.png",
-      "size": 10248
+      "size": 7914
     },
     {
       "name": "monster_310000300.png",
       "path": "monster/monster_310000300.png",
-      "size": 18376
+      "size": 13956
     },
     {
       "name": "monster_310000310.png",
       "path": "monster/monster_310000310.png",
-      "size": 12374
+      "size": 11162
     },
     {
       "name": "monster_310000320.png",
       "path": "monster/monster_310000320.png",
-      "size": 11890
+      "size": 10826
     },
     {
       "name": "monster_310000620.png",
       "path": "monster/monster_310000620.png",
-      "size": 12698
+      "size": 11784
     },
     {
       "name": "monster_310000690.png",
       "path": "monster/monster_310000690.png",
-      "size": 10446
+      "size": 9560
     },
     {
       "name": "monster_310000710.png",
       "path": "monster/monster_310000710.png",
-      "size": 11700
+      "size": 10930
     },
     {
       "name": "monster_310000800.png",
       "path": "monster/monster_310000800.png",
-      "size": 17076
+      "size": 15528
     },
     {
       "name": "monster_310000810.png",
       "path": "monster/monster_310000810.png",
-      "size": 17042
+      "size": 15738
     },
     {
       "name": "monster_310000850.png",
       "path": "monster/monster_310000850.png",
-      "size": 12676
+      "size": 10968
     },
     {
       "name": "monster_310000860.png",
       "path": "monster/monster_310000860.png",
-      "size": 19046
+      "size": 16784
     },
     {
       "name": "monster_310000870.png",
       "path": "monster/monster_310000870.png",
-      "size": 11710
+      "size": 10198
     },
     {
       "name": "monster_310000880.png",
       "path": "monster/monster_310000880.png",
-      "size": 12466
+      "size": 11146
     },
     {
       "name": "monster_310000890.png",
       "path": "monster/monster_310000890.png",
-      "size": 12946
+      "size": 10724
     },
     {
       "name": "monster_310001050.png",
@@ -95,127 +95,127 @@
     {
       "name": "monster_320000140.png",
       "path": "monster/monster_320000140.png",
-      "size": 9606
+      "size": 8898
     },
     {
       "name": "monster_320000150.png",
       "path": "monster/monster_320000150.png",
-      "size": 10512
+      "size": 8698
     },
     {
       "name": "monster_320000160.png",
       "path": "monster/monster_320000160.png",
-      "size": 12832
+      "size": 10860
     },
     {
       "name": "monster_320000170.png",
       "path": "monster/monster_320000170.png",
-      "size": 16332
+      "size": 14266
     },
     {
       "name": "monster_320000360.png",
       "path": "monster/monster_320000360.png",
-      "size": 14092
+      "size": 13400
     },
     {
       "name": "monster_320000370.png",
       "path": "monster/monster_320000370.png",
-      "size": 15098
+      "size": 14364
     },
     {
       "name": "monster_320000380.png",
       "path": "monster/monster_320000380.png",
-      "size": 14306
+      "size": 13452
     },
     {
       "name": "monster_320000390.png",
       "path": "monster/monster_320000390.png",
-      "size": 14358
+      "size": 13570
     },
     {
       "name": "monster_320000400.png",
       "path": "monster/monster_320000400.png",
-      "size": 13952
+      "size": 13286
     },
     {
       "name": "monster_320000410.png",
       "path": "monster/monster_320000410.png",
-      "size": 14056
+      "size": 13166
     },
     {
       "name": "monster_320000420.png",
       "path": "monster/monster_320000420.png",
-      "size": 17818
+      "size": 17064
     },
     {
       "name": "monster_320000620.png",
       "path": "monster/monster_320000620.png",
-      "size": 13126
+      "size": 8990
     },
     {
       "name": "monster_320000630.png",
       "path": "monster/monster_320000630.png",
-      "size": 16018
+      "size": 15090
     },
     {
       "name": "monster_320000640.png",
       "path": "monster/monster_320000640.png",
-      "size": 20242
+      "size": 19236
     },
     {
       "name": "monster_320000650.png",
       "path": "monster/monster_320000650.png",
-      "size": 13426
+      "size": 12462
     },
     {
       "name": "monster_330000100.png",
       "path": "monster/monster_330000100.png",
-      "size": 18172
+      "size": 16200
     },
     {
       "name": "monster_340000050.png",
       "path": "monster/monster_340000050.png",
-      "size": 23612
+      "size": 22130
     },
     {
       "name": "monster_340000112.png",
       "path": "monster/monster_340000112.png",
-      "size": 16092
+      "size": 15534
     },
     {
       "name": "monster_340000120.png",
       "path": "monster/monster_340000120.png",
-      "size": 22660
+      "size": 21208
     },
     {
       "name": "monster_340000150.png",
       "path": "monster/monster_340000150.png",
-      "size": 20542
+      "size": 19420
     },
     {
       "name": "monster_340000190.png",
       "path": "monster/monster_340000190.png",
-      "size": 22432
+      "size": 21518
     },
     {
       "name": "monster_340000200.png",
       "path": "monster/monster_340000200.png",
-      "size": 24358
+      "size": 23626
     },
     {
       "name": "monster_340000240.png",
       "path": "monster/monster_340000240.png",
-      "size": 16982
+      "size": 16544
     },
     {
       "name": "monster_340000290.png",
       "path": "monster/monster_340000290.png",
-      "size": 14264
+      "size": 12080
     },
     {
       "name": "monster_340000330.png",
       "path": "monster/monster_340000330.png",
-      "size": 21396
+      "size": 19702
     },
     {
       "name": "monster_340000360.png",
