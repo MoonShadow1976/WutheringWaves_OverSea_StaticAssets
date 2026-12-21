@@ -5498,5 +5498,255 @@
         "pool_type": "武器活动唤取",
         "start_time": "版本更新时间",
         "end_time": "2026-12-21 11:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1583551314142396416",
+        "name": "",
+        "title": "沉溺猩红夜色",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/16a0baec09594eb6bdd3262d7f0ec1f620261218.jpeg",
+        "five_star_ids": [
+            "1213"
+        ],
+        "five_star_names": [
+            "安娜"
+        ],
+        "four_star_ids": [
+            "1202",
+            "1204",
+            "1504"
+        ],
+        "four_star_names": [
+            "炽霞",
+            "莫特斐",
+            "灯灯"
+        ],
+        "pool_type": "角色活动唤取",
+        "start_time": "版本更新时间",
+        "end_time": "2027-01-14 09:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1583557181281632256",
+        "name": "",
+        "title": "飞星自春天启航",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/89cc9356d7fc4084860bbeb552a77f3e20261218.jpeg",
+        "five_star_ids": [
+            "1210"
+        ],
+        "five_star_names": [
+            "爱弥斯"
+        ],
+        "four_star_ids": [
+            "1202",
+            "1204",
+            "1504"
+        ],
+        "four_star_names": [
+            "炽霞",
+            "莫特斐",
+            "灯灯"
+        ],
+        "pool_type": "角色活动唤取",
+        "start_time": "版本更新时间",
+        "end_time": "2027-01-14 09:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1583557181281632256",
+        "name": "莫宁",
+        "title": "纵使星光于无穷远",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/89cc9356d7fc4084860bbeb552a77f3e20261218.jpeg",
+        "five_star_ids": [
+            "1209"
+        ],
+        "five_star_names": [
+            "莫宁"
+        ],
+        "four_star_ids": [
+            "1202",
+            "1204",
+            "1504"
+        ],
+        "four_star_names": [
+            "炽霞",
+            "莫特斐",
+            "灯灯"
+        ],
+        "pool_type": "角色活动唤取",
+        "start_time": "版本更新时间",
+        "end_time": "2027-01-14 09:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1583557181281632256",
+        "name": "宙算仪轨",
+        "title": "浮声沉兵",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/89cc9356d7fc4084860bbeb552a77f3e20261218.jpeg",
+        "five_star_ids": [
+            "21010066"
+        ],
+        "five_star_names": [
+            "宙算仪轨"
+        ],
+        "four_star_ids": [
+            "21010024",
+            "21020044",
+            "21050044"
+        ],
+        "four_star_names": [
+            "异响空灵",
+            "不归孤军",
+            "今州守望"
+        ],
+        "pool_type": "武器活动唤取",
+        "start_time": "版本更新时间",
+        "end_time": "2027-01-14 09:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1583557181281632256",
+        "name": "永远的启明星",
+        "title": "永远的启明星",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/89cc9356d7fc4084860bbeb552a77f3e20261218.jpeg",
+        "five_star_ids": [
+            "21020076"
+        ],
+        "five_star_names": [
+            "永远的启明星"
+        ],
+        "four_star_ids": [
+            "21010024",
+            "21020044",
+            "21050044"
+        ],
+        "four_star_names": [
+            "异响空灵",
+            "不归孤军",
+            "今州守望"
+        ],
+        "pool_type": "武器活动唤取",
+        "start_time": "版本更新时间",
+        "end_time": "2027-01-14 09:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1583552325443616768",
+        "name": "魇欲",
+        "title": "魇欲",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/19b94051d3374948aa5d2adc8d42447720261218.jpeg",
+        "five_star_ids": [
+            "21050126"
+        ],
+        "five_star_names": [
+            "魇欲"
+        ],
+        "four_star_ids": [
+            "21010024",
+            "21020044",
+            "21050044"
+        ],
+        "four_star_names": [
+            "异响空灵",
+            "不归孤军",
+            "今州守望"
+        ],
+        "pool_type": "武器活动唤取",
+        "start_time": "版本更新时间",
+        "end_time": "2027-01-14 09:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1583555769122000896",
+        "name": "",
+        "title": "怒 烬中重燃",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/055d0265a0de47deafcca73df8fb868f20261218.jpeg",
+        "five_star_ids": [
+            "1308"
+        ],
+        "five_star_names": [
+            "丽贝卡"
+        ],
+        "four_star_ids": [
+            "1202",
+            "1204",
+            "1504"
+        ],
+        "four_star_names": [
+            "炽霞",
+            "莫特斐",
+            "灯灯"
+        ],
+        "pool_type": "角色活动唤取",
+        "start_time": "版本更新时间",
+        "end_time": "2027-02-01 11:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1583554284273770496",
+        "name": "",
+        "title": "梦 行于月畔",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/d2ff5b49df0e430c8cf1ceaea6f8bae320261218.jpeg",
+        "five_star_ids": [
+            "1511"
+        ],
+        "five_star_names": [
+            "露西"
+        ],
+        "four_star_ids": [
+            "1202",
+            "1204",
+            "1504"
+        ],
+        "four_star_names": [
+            "炽霞",
+            "莫特斐",
+            "灯灯"
+        ],
+        "pool_type": "角色活动唤取",
+        "start_time": "版本更新时间",
+        "end_time": "2027-02-01 11:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1583556322820849664",
+        "name": "碎骨",
+        "title": "碎骨",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/fae5dc70196a4d47819935f1bc9661d320261218.jpeg",
+        "five_star_ids": [
+            "21030066"
+        ],
+        "five_star_names": [
+            "碎骨"
+        ],
+        "four_star_ids": [
+            "21010024",
+            "21020044",
+            "21050044"
+        ],
+        "four_star_names": [
+            "异响空灵",
+            "不归孤军",
+            "今州守望"
+        ],
+        "pool_type": "武器活动唤取",
+        "start_time": "版本更新时间",
+        "end_time": "2027-02-01 11:59:59"
+    },
+    {
+        "bbs": "https://www.kurobbs.com/mc/post/1583555198815936512",
+        "name": "蜃影",
+        "title": "蜃影",
+        "pic": "https://prod-alicdn-community.kurobbs.com/forum/d2f94f4e959a482fa688c9f681b8b85420261218.jpeg",
+        "five_star_ids": [
+            "21030056"
+        ],
+        "five_star_names": [
+            "蜃影"
+        ],
+        "four_star_ids": [
+            "21010024",
+            "21020044",
+            "21050044"
+        ],
+        "four_star_names": [
+            "异响空灵",
+            "不归孤军",
+            "今州守望"
+        ],
+        "pool_type": "武器活动唤取",
+        "start_time": "版本更新时间",
+        "end_time": "2027-02-01 11:59:59"
     }
 ]
