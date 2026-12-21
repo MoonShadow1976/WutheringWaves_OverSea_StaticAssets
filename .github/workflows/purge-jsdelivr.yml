@@ -6,6 +6,7 @@ on:
     paths:
       - 'js/oversea_codes.js'
       - 'images/calendar.jpg'
+      - 'pool_list/data/compressed_pool.json'
   workflow_dispatch:
 
 jobs:
