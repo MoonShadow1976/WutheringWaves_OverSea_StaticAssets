@@ -460,12 +460,14 @@ def get_extra_pool():
                 five_r_star_text = five_r_star_text.group(1)
                 # 核心正则：(?:「|\[) 匹配 「 或 [ ，(?:」|\]) 匹配 」 或 ]
                 five_star_matches = re.findall(r"(?:「|\[)(.*?)(?:」|\])", five_r_star_text)
-                if len(five_star_matches) != 1:
+                # 过滤掉包含"唤取"或"阶段"的内容
+                five_star_matches = [m for m in five_star_matches if "唤取" not in m and "阶段" not in m]
+                if len(five_star_matches) > 1:
                     first_up_pool = five_star_matches[0]
                     not_first_up_pool = five_star_matches[1:]
                     up_pool = get_pool_detail("title", first_up_pool, end_time)
                 else:  # https://www.kurobbs.com/mc/post/1516482517426167808 与同期up四星不一致，单独写fix
-                    print(" 角色/武器活动唤取 角色 ！需手动修复，写入fixed")
+                    print("    ====!!==  角色/武器活动唤取 角色 ！需手动修复，写入fixed  ==!!====")
                 #     not_first_up_pool = five_star_matches
                 #     up_pool = get_pool_detail("pool_type", "角色活动唤取", end_time)
                 if up_pool:
@@ -482,8 +484,8 @@ def get_extra_pool():
                             pool["start_time"] = extra["start_time"]
 
                             add_pool(pool)
-                elif len(five_star_matches) != 1:
-                    print(" 角色/武器活动唤取 角色 ！需手动修复，写入fixed")
+                elif len(five_star_matches) > 1:
+                    print("    ====!!==  角色/武器活动唤取 角色 ！需手动修复，写入fixed  ==!!====")
 
             # 提取5星武器
             five_w_star_text = re.search(r"角色活动唤取(.*?)(?=武器活动唤取|$)", extra["content"])
@@ -492,12 +494,14 @@ def get_extra_pool():
                 five_w_star_text = five_w_star_text.group(1)
                 # 核心正则：(?:「|\[) 匹配 「 或 [ ，(?:」|\]) 匹配 」 或 ]
                 five_star_matches = re.findall(r"(?:「|\[)(.*?)(?:」|\])", five_w_star_text)
-                if len(five_star_matches) != 1:
+                # 过滤掉包含"唤取"或"阶段"的内容
+                five_star_matches = [m for m in five_star_matches if "唤取" not in m and "阶段" not in m]
+                if len(five_star_matches) > 1:
                     first_up_pool = five_star_matches[0]
                     not_first_up_pool = five_star_matches[1:]
                     up_pool = get_pool_detail("name", first_up_pool, end_time)
                 else:
-                    print(" 角色/武器活动唤取 武器 ！需手动修复，写入fixed")
+                    print("    ====!!==  角色/武器活动唤取 武器 ！需手动修复，写入fixed  ==!!====")
                 #     not_first_up_pool = five_star_matches
                 #     up_pool = get_pool_detail("pool_type", "武器活动唤取", end_time)
                 if up_pool:
@@ -514,8 +518,8 @@ def get_extra_pool():
                             pool["start_time"] = extra["start_time"]
 
                             add_pool(pool)
-                elif len(five_star_matches) != 1:
-                    print(" 角色/武器活动唤取 武器 ！需手动修复，写入fixed")
+                elif len(five_star_matches) > 1:
+                    print("    ====!!==  角色/武器活动唤取 武器 ！需手动修复，写入fixed  ==!!====")
 
 
 get_pool_list("角色活动唤取")

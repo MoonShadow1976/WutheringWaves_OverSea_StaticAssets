@@ -6,6 +6,7 @@ on:
     paths:
       - 'js/oversea_codes.js'
       - 'images/calendar.jpg'
+      - 'pool_list/data/compressed_pool.json'
   workflow_dispatch:
 
 jobs:
@@ -15,6 +16,7 @@ jobs:
     outputs:
       js_changed: ${{ steps.check-files.outputs.js_changed }}
       jpg_changed: ${{ steps.check-files.outputs.jpg_changed }}
+      json_changed: ${{ steps.check-files.outputs.json_changed }}
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -24,12 +26,23 @@ jobs:
       - name: Check modified files
         id: check-files
         run: |
-          # 更可靠的变更检测方法
           echo "Last commit: $(git log -1 --oneline)"
           echo "Previous commit: $(git log -2 --oneline | tail -1)"
-          
-          # 使用更精确的git命令检测变更
-          if git diff --name-only ${{ github.event.before }} ${{ github.event.after }} | grep -q "^js/oversea_codes.js$"; then
+
+          # 手动触发时 before/after 可能为空，兜底用 HEAD~1..HEAD
+          BEFORE="${{ github.event.before }}"
+          AFTER="${{ github.event.after }}"
+          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            BEFORE="HEAD~1"
+            AFTER="HEAD"
+          fi
+          echo "Diff range: $BEFORE..$AFTER"
+
+          CHANGED_FILES=$(git diff --name-only "$BEFORE" "$AFTER" || true)
+          echo "All changed files:"
+          echo "$CHANGED_FILES"
+
+          if echo "$CHANGED_FILES" | grep -qxF "js/oversea_codes.js"; then
             echo "js_changed=true" >> $GITHUB_OUTPUT
             echo "✅ JS file was changed"
           else
@@ -37,24 +50,27 @@ jobs:
             echo "❌ JS file was not changed"
           fi
 
-          if git diff --name-only ${{ github.event.before }} ${{ github.event.after }} | grep -q "^images/calendar.jpg$"; then
+          if echo "$CHANGED_FILES" | grep -qxF "images/calendar.jpg"; then
             echo "jpg_changed=true" >> $GITHUB_OUTPUT
             echo "✅ JPG file was changed"
           else
             echo "jpg_changed=false" >> $GITHUB_OUTPUT
             echo "❌ JPG file was not changed"
           fi
-          
-          # 调试信息：显示所有变更的文件
-          echo "All changed files:"
-          git diff --name-only ${{ github.event.before }} ${{ github.event.after }} || echo "无法获取变更文件列表"
+
+          if echo "$CHANGED_FILES" | grep -qxF "pool_list/data/compressed_pool.json"; then
+            echo "json_changed=true" >> $GITHUB_OUTPUT
+            echo "✅ JSON file was changed"
+          else
+            echo "json_changed=false" >> $GITHUB_OUTPUT
+            echo "❌ JSON file was not changed"
+          fi
 
   purge-cache:
     name: Purge jsDelivr Cache (Conditional)
     runs-on: ubuntu-latest
     needs: check-changes
-    # 只有当文件真正变更时才运行此job
-    if: needs.check-changes.outputs.js_changed == 'true' || needs.check-changes.outputs.jpg_changed == 'true'
+    if: needs.check-changes.outputs.js_changed == 'true' || needs.check-changes.outputs.jpg_changed == 'true' || needs.check-changes.outputs.json_changed == 'true'
     steps:
       - name: Purge oversea_codes.js (if changed)
         if: needs.check-changes.outputs.js_changed == 'true'
@@ -80,14 +96,25 @@ jobs:
             echo "❌ Failed to purge Image file cache. HTTP code: $http_code"
           fi
 
+      - name: Purge compressed_pool.json (if changed)
+        if: needs.check-changes.outputs.json_changed == 'true'
+        run: |
+          echo "🔄 Purging JSON file from jsDelivr cache..."
+          response=$(curl -s -w "%{http_code}" "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/pool_list/data/compressed_pool.json")
+          http_code=${response: -3}
+          if [ "$http_code" = "200" ]; then
+            echo "✅ Successfully purged JSON file cache"
+          else
+            echo "❌ Failed to purge JSON file cache. HTTP code: $http_code"
+          fi
+
   no-changes:
     name: No changes detected
     runs-on: ubuntu-latest
     needs: check-changes
-    # 只有当没有文件变更时才运行此job
-    if: needs.check-changes.outputs.js_changed != 'true' && needs.check-changes.outputs.jpg_changed != 'true'
+    if: needs.check-changes.outputs.js_changed != 'true' && needs.check-changes.outputs.jpg_changed != 'true' && needs.check-changes.outputs.json_changed != 'true'
     steps:
       - name: Notify no changes
         run: |
-          echo "ℹ️ No targeted files (js/oversea_codes.js or images/calendar.jpg) were changed in this commit."
+          echo "ℹ️ No targeted files (js/oversea_codes.js, images/calendar.jpg, pool_list/data/compressed_pool.json) were changed in this commit."
           echo "Skipping cache purge."
